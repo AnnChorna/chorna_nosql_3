@@ -17,13 +17,23 @@
 
 # Task 2
 
-![img.png](img/img.png)
+За допомогою функції імпорту додано csv файли.
+Дані з них намаплені на схему графа. Файли users, movies та genres перетворено у вузли, а rating та movie_genres в ребра.
+
+Схему графа можна побачити тут. ⬇️
 ![img.png](img/img_1.png)
 
+Намаплену схему імпортовано до тестового істансу.
+![img.png](img/img.png)
+
+
+Перевірки імпортованих вузлів.
 ![img.png](img/img_3.png)
 ![img.png](img/img_2.png)
 ![img.png](img/img_4.png)
 
+
+Додавання індексів до схеми.
 ```
 CREATE CONSTRAINT user_id_unique IF NOT EXISTS
 FOR (u:User)
